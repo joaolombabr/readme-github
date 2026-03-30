@@ -12,7 +12,7 @@
 
 ---
 
-## > whoami
+## > About me
 
 I'm a **Full Stack Developer** and **AI Systems Engineer** based in Brazil, focused on building scalable, production-ready applications — from modern web interfaces to intelligent systems powered by LLMs.
 
